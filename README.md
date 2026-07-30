@@ -1,6 +1,6 @@
 # 🧮 BMI Calculator
 
-A simple, responsive, and interactive BMI (Body Mass Index) Calculator that helps users calculate their BMI based on height and weight. The application instantly displays the BMI value along with the corresponding health category, making it easy to understand your body weight status.
+A simple and responsive **BMI (Body Mass Index) Calculator** built using **HTML, CSS, and JavaScript**. Users can calculate their BMI by entering their height and weight, and instantly receive their BMI value along with a health status. The application also includes a **Light/Dark Mode** toggle for a better user experience.
 
 ## 🌐 Live Demo
 
@@ -10,16 +10,17 @@ https://bmi-calculator-sigma-rust.vercel.app/
 
 ## ✨ Features
 
-- 📏 Calculate BMI using height and weight
-- ⚡ Instant calculation
-- 📊 Displays BMI category
+- 📏 Calculate BMI using height (cm) and weight (kg)
+- ⚡ Instant BMI calculation
+- 📊 Displays BMI value up to 2 decimal places
+- 💡 Shows BMI status
   - Underweight
-  - Normal Weight
+  - Healthy Weight
   - Overweight
-  - Obese
-- 📱 Fully responsive design
-- 🎨 Modern and clean user interface
-- ✅ Input validation for better user experience
+- 🌙 Dark Mode
+- ☀️ Light Mode
+- 📱 Responsive design
+- 🎨 Clean and modern UI
 
 ---
 
@@ -28,7 +29,7 @@ https://bmi-calculator-sigma-rust.vercel.app/
 - HTML5
 - CSS3
 - JavaScript (ES6)
-- Vercel (Deployment)
+- Vercel
 
 ---
 
@@ -39,7 +40,6 @@ BMI-Calculator/
 │── index.html
 │── style.css
 │── script.js
-│── assets/
 └── README.md
 ```
 
@@ -53,65 +53,49 @@ BMI-Calculator/
 git clone https://github.com/your-username/BMI-Calculator.git
 ```
 
-### Navigate to the Project
+### Open the Project
 
 ```bash
 cd BMI-Calculator
 ```
 
-### Run the Project
-
-Simply open `index.html` in your browser, or use the Live Server extension in VS Code.
+Run `index.html` in your browser or use the Live Server extension in VS Code.
 
 ---
 
 ## 📐 BMI Formula
 
-**Metric**
-
-```
+```text
 BMI = Weight (kg) / Height² (m²)
 ```
 
-BMI Categories:
+---
 
-| BMI | Category |
-|------|----------|
-| Below 18.5 | Underweight |
-| 18.5 – 24.9 | Normal Weight |
-| 25 – 29.9 | Overweight |
-| 30 and above | Obese |
+## 📸 Features Preview
+
+- Enter weight and height
+- Click **Calculate**
+- View your BMI score
+- See your health status
+- Switch between Light and Dark themes
 
 ---
 
-## 🎯 Future Improvements
+## 🔮 Future Improvements
 
-- Dark Mode
-- Imperial Unit Support
-- BMI History
-- Health Tips & Recommendations
-- Animated Result Display
-- Download Report as PDF
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome!
-
-1. Fork the repository
-2. Create a feature branch
-3. Commit your changes
-4. Open a Pull Request
+- Better BMI category ranges
+- Input validation
+- BMI chart
+- Health recommendations
+- BMI history
+- Imperial unit support
 
 ---
 
 ## 📄 License
 
-This project is open source and available under the MIT License.
+This project is licensed under the MIT License.
 
 ---
 
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
+⭐ If you like this project, don't forget to star the repository!
